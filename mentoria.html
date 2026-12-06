@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mentoria UGC ✿ Iara Gonçalves</title>
-<meta name="description" content="Mentoria individual de UGC com Iara Gonçalves: análise do seu perfil e portfólio, bio nova, posicionamento e plano de ação.">
+<title>Seu Primeiro SIM em 30 Dias ✿ Mentoria UGC · Iara Gonçalves</title>
+<meta name="description" content="Mentoria individual de UGC com Iara Gonçalves: 4 encontros em 4 semanas para sair do silêncio das marcas e fechar sua primeira parceria. Vagas para 2027 abertas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -17,78 +17,82 @@
   body{background:var(--forest);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
 
+  /* topo */
   header{background:var(--butter);position:relative;padding:22px 22px 40px;text-align:center}
   header::after{
     content:"";position:absolute;left:0;right:0;bottom:-14px;height:14px;
     background:radial-gradient(circle at 14px 0, var(--butter) 13px, transparent 14px) repeat-x;
     background-size:28px 14px;
   }
-  .voltar{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--forest);opacity:.75;margin-bottom:18px}
+  .voltar{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--forest);opacity:.75;margin-bottom:16px}
   .voltar:hover{opacity:1}
-  .retrato{position:relative;width:150px;height:160px;margin:0 auto 16px}
-  .retrato::before{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:136px;height:148px;border-radius:68px 68px 0 0;background:var(--forest)}
-  .retrato img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:150px;z-index:1;clip-path:inset(-30px 7px 0 7px)}
-  .retrato .base{position:absolute;left:50%;bottom:-3px;transform:translateX(-50%);width:140px;height:5px;border-radius:3px;background:var(--olive);z-index:2}
-  .tag{font-size:12px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--olive-dark)}
-  h1{font-family:"Fraunces",serif;font-weight:600;font-size:31px;line-height:1.12;color:var(--forest);margin:8px auto 10px;max-width:360px}
-  .sub{font-size:15.5px;color:#3b4237;line-height:1.5;max-width:340px;margin:0 auto}
-  .preco{margin:20px auto 0;display:inline-block;background:var(--cream);border-radius:14px;padding:12px 22px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
-  .preco small{display:block;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted)}
-  .preco strong{font-family:"Fraunces",serif;font-size:34px;font-weight:600;color:var(--forest)}
-
-  .btn{
-    display:flex;align-items:center;justify-content:space-between;gap:12px;
-    background:var(--zap);color:var(--cream);padding:16px 20px;border-radius:999px;
-    font-weight:700;font-size:13.5px;letter-spacing:1.2px;text-transform:uppercase;
-    box-shadow:0 8px 18px rgba(0,0,0,.2);transition:transform .2s;
-  }
-  .btn:hover{transform:translateY(-2px)}
-  .btn .seta{font-size:18px}
-  header .btn{max-width:340px;margin:18px auto 0}
-  .mini{font-size:12.5px;color:var(--muted);margin-top:10px}
-
-  main{max-width:460px;margin:0 auto;padding:44px 18px 30px}
-  .rotulo{color:var(--butter);font-size:12px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;margin:8px 4px 14px}
-  .card{background:var(--cream);border-radius:6px;padding:24px 22px;margin-bottom:18px;box-shadow:0 10px 24px rgba(0,0,0,.28)}
-  .card h2{font-family:"Fraunces",serif;font-weight:600;font-size:25px;line-height:1.15;margin-bottom:10px}
-  .card p{font-size:15px;color:var(--muted);line-height:1.55}
-  .card p + p{margin-top:10px}
-  .card p b{color:var(--ink)}
-  .destaque{background:var(--butter)}
-
-  .itens{list-style:none;margin-top:6px}
-  .itens li{padding:14px 0 14px 34px;border-bottom:1px dashed #cfc8b4;position:relative;font-size:14.5px;color:var(--muted);line-height:1.5}
-  .itens li:last-child{border-bottom:0}
-  .itens li::before{content:"✿";position:absolute;left:4px;top:13px;color:var(--olive);font-size:17px}
-  .itens li b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:2px}
-
-  .passos{counter-reset:p;list-style:none}
-  .passos li{counter-increment:p;display:flex;gap:14px;align-items:flex-start;padding:10px 0}
-  .passos li::before{
-    content:counter(p);flex:0 0 34px;height:34px;border-radius:50%;
-    background:var(--forest);color:var(--butter);display:grid;place-items:center;
-    font-family:"Fraunces",serif;font-weight:600;font-size:17px;
-  }
-  .passos li span{font-size:14.5px;color:var(--muted);line-height:1.5;padding-top:6px}
-  .passos li b{color:var(--ink)}
-
-  details{border-bottom:1px dashed #cfc8b4;padding:14px 0}
-  details:last-child{border-bottom:0}
-  summary{cursor:pointer;list-style:none;font-weight:700;font-size:15px;display:flex;justify-content:space-between;gap:10px}
-  summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";color:var(--olive);font-size:20px;line-height:1}
-  details[open] summary::after{content:"–"}
-  details p{margin-top:8px;font-size:14.5px}
+  .retrato{position:relative;width:140px;height:150px;margin:0 auto 16px}
+  .retrato::before{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:128px;height:138px;border-radius:64px 64px 0 0;background:var(--forest)}
+  .retrato img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:140px;z-index:1;clip-path:inset(-30px 6px 0 6px)}
+  .retrato .base{position:absolute;left:50%;bottom:-3px;transform:translateX(-50%);width:132px;height:5px;border-radius:3px;background:var(--olive);z-index:2}
 
   .selo-2027{
     display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;
     background:var(--forest);color:var(--butter);padding:8px 16px;border-radius:999px;
     font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;
   }
-  .selo-2027 .ponto{width:8px;height:8px;border-radius:50%;background:#7BD88F;box-shadow:0 0 0 0 rgba(123,216,143,.7);animation:pulsa 1.8s infinite}
-  @keyframes pulsa{70%{box-shadow:0 0 0 8px rgba(123,216,143,0)}100%{box-shadow:0 0 0 0 rgba(123,216,143,0)}}
+  .selo-2027 .ponto{width:8px;height:8px;border-radius:50%;background:#7BD88F;animation:pulsa 1.8s infinite}
+  @keyframes pulsa{0%{box-shadow:0 0 0 0 rgba(123,216,143,.7)}70%{box-shadow:0 0 0 8px rgba(123,216,143,0)}100%{box-shadow:0 0 0 0 rgba(123,216,143,0)}}
 
-  .reserva{scroll-margin-top:16px}
+  .tag{font-size:12px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;color:var(--olive-dark)}
+  h1{font-family:"Fraunces",serif;font-weight:600;font-size:34px;line-height:1.08;color:var(--forest);margin:8px auto 10px;max-width:360px}
+  h1 em{font-style:normal;color:var(--olive-dark)}
+  .sub{font-size:15.5px;color:#3b4237;line-height:1.5;max-width:340px;margin:0 auto}
+
+  .preco{margin:20px auto 0;max-width:340px;background:var(--cream);border-radius:16px;padding:16px 20px;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+  .preco small{display:block;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--olive-dark)}
+  .preco strong{display:block;font-family:"Fraunces",serif;font-size:40px;font-weight:600;color:var(--forest);line-height:1.1;margin:2px 0}
+  .preco span{font-size:13px;color:var(--muted)}
+
+  .btn{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    background:var(--zap);color:var(--cream);padding:16px 20px;border-radius:999px;
+    font-weight:700;font-size:14px;letter-spacing:1.2px;text-transform:uppercase;
+    box-shadow:0 8px 18px rgba(0,0,0,.2);transition:transform .2s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn .seta{font-size:18px}
+  header .btn{max-width:340px;margin:16px auto 0}
+  .mini{font-size:12.5px;color:var(--muted);margin-top:10px}
+
+  /* corpo */
+  main{max-width:460px;margin:0 auto;padding:44px 18px 30px}
+  .rotulo{color:var(--butter);font-size:12px;font-weight:700;letter-spacing:2.4px;text-transform:uppercase;margin:8px 4px 14px}
+  .card{background:var(--cream);border-radius:6px;padding:24px 22px;margin-bottom:18px;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+  .card h2{font-family:"Fraunces",serif;font-weight:600;font-size:24px;line-height:1.15;margin-bottom:10px}
+  .card p{font-size:15px;color:var(--muted);line-height:1.55}
+  .card p + p{margin-top:10px}
+  .card p b{color:var(--ink)}
+  .destaque{background:var(--butter)}
+
+  .itens{list-style:none}
+  .itens li{padding:13px 0 13px 32px;border-bottom:1px dashed #cfc8b4;position:relative;font-size:14.5px;color:var(--muted);line-height:1.5}
+  .itens li:first-child{padding-top:2px}
+  .itens li:first-child::before{top:1px}
+  .itens li:last-child{border-bottom:0;padding-bottom:0}
+  .itens li::before{content:"✿";position:absolute;left:2px;top:12px;color:var(--olive);font-size:17px}
+  .itens li b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:2px}
+  .semana{display:inline-block;font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--olive-dark);margin-bottom:2px}
+
+  .bonus li::before{content:"🎁";font-size:16px}
+
+  .garantia{display:flex;gap:16px;align-items:flex-start}
+  .garantia .selo{
+    flex:0 0 64px;height:64px;border-radius:50%;background:var(--forest);color:var(--butter);
+    display:grid;place-items:center;text-align:center;line-height:1;
+    font-family:"Fraunces",serif;font-weight:600;font-size:22px;
+  }
+  .garantia .selo small{display:block;font-family:"DM Sans",sans-serif;font-size:9px;letter-spacing:1px;text-transform:uppercase;margin-top:2px}
+  .garantia h2{font-size:21px;margin-bottom:6px}
+
+  /* reserva */
+  .reserva{text-align:center;scroll-margin-top:16px}
+  .reserva .preco{box-shadow:none;margin:14px auto 4px;background:var(--cream)}
   .reserva form{display:grid;gap:8px;margin-top:16px;text-align:left}
   .reserva label{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--forest);margin-top:6px}
   .reserva input{
@@ -98,8 +102,6 @@
   .reserva input:focus{outline:none;border-color:var(--olive)}
   .reserva button.btn{border:0;cursor:pointer;width:100%;font-family:inherit;margin-top:12px}
 
-  .final{text-align:center}
-  .final .btn{margin-top:18px}
   footer{text-align:center;color:#c9c6b8;font-size:13px;padding:10px 20px 40px}
   footer a{color:var(--butter)}
 </style>
@@ -114,79 +116,75 @@
   </div>
   <span class="selo-2027"><span class="ponto"></span>Vagas para 2027 abertas</span>
   <p class="tag">Mentoria individual de UGC</p>
-  <h1>Faça as marcas pararem de passar batido por você</h1>
-  <p class="sub">Uma call só sua comigo: eu olho o seu perfil como uma marca olharia, mostro o que está te travando e você sai sabendo exatamente o que fazer.</p>
-  <div class="preco"><small>Investimento</small><strong>R$ 397</strong></div>
-  <a class="btn" href="#reservar">
-    Eu quero! Reservar minha vaga <span class="seta">»</span>
-  </a>
-  <p class="mini">Vagas de 2027 abertas ✿ Poucas vagas por mês</p>
+  <h1>Seu primeiro <em>SIM</em> em 30 dias</h1>
+  <p class="sub">Mentoria individual pra você sair do silêncio das marcas e fechar sua primeira parceria em 30 dias.</p>
+
+  <div class="preco">
+    <small>Turma fundadora 2027</small>
+    <strong>R$ 1.497</strong>
+    <span>Preço de fundadora válido só nas primeiras 72 horas</span>
+  </div>
+  <a class="btn" href="#reservar">Eu quero! <span class="seta">»</span></a>
+  <p class="mini">4 encontros individuais ✿ Garantia de 7 dias</p>
 </header>
 
 <main>
 
-  <p class="rotulo">O que quase ninguém te conta</p>
   <div class="card">
-    <h2>Não é falta de seguidor. É o que a marca vê em poucos segundos.</h2>
-    <p>Quando a marca abre o seu perfil, ela não assiste tudo. Ela bate o olho na <b>bio</b>, no <b>portfólio</b> e decide ali se você parece alguém pronta pra trabalhar com ela.</p>
-    <p>Se essa primeira impressão não convence, a sua mensagem fica no vácuo — mesmo que o seu conteúdo seja bom. E o pior: ninguém te avisa o porquê.</p>
-    <p>Na mentoria eu te mostro <b>exatamente</b> o que está fazendo isso acontecer no <b>seu</b> perfil.</p>
-  </div>
-
-  <p class="rotulo">Minha história</p>
-  <div class="card destaque">
-    <h2>Eu já fiquei no vácuo também 😅</h2>
-    <p>Comecei com <b>menos de 3 mil seguidores</b>, sem curso nenhum, mandando mensagem pra marca e ficando sem resposta.</p>
-    <p>Fui ajustando perfil, portfólio e a forma de abordar até as respostas começarem a chegar. Hoje já fechei com <b>mais de 100 marcas</b>.</p>
-    <p>Essa mentoria é o atalho que eu queria ter tido lá no começo.</p>
+    <h2>Você manda mensagem pra marca. Espera. Nada.</h2>
+    <p>Quando vem resposta, é um “não deu match”. E você fica se perguntando o que tem de errado com você.</p>
+    <p>Eu estive aí. Comecei com <b>menos de 3 mil seguidores</b>, sem curso, ficando no vácuo. Hoje já fechei com <b>mais de 100 marcas</b> e faturei <b>mais de 70 mil com UGC</b> em menos de um ano, trabalhando de casa.</p>
+    <p>O que mudou não foi fama. Foi descobrir <b>o que a marca olha no seu perfil nos primeiros segundos</b> e o que ela espera ler na sua mensagem — o que quase ninguém te conta. Agora eu faço isso com você, de perto.</p>
   </div>
 
   <p class="rotulo">O que você recebe</p>
   <div class="card">
     <ul class="itens">
-      <li><b>Análise do seu perfil, bio e portfólio</b>Feita por mim, olhando como uma marca olharia — nada de checklist genérico, é o seu perfil.</li>
-      <li><b>Bio nova pensada pra atrair marca</b>Você sai com ela pronta pra colocar no ar, sem ficar dias reescrevendo.</li>
-      <li><b>Seu diferencial e posicionamento</b>Pra você parar de parecer “só mais uma creator” e a marca entender por que escolher você.</li>
-      <li><b>Modelo de mensagem pra abordar as marcas</b>Pra você nunca mais travar na hora de chamar uma marca sem saber o que escrever.</li>
-      <li><b>Plano de ação com a ordem do que fazer</b>Primeiro isso, depois aquilo. Acaba a sensação de não saber por onde começar.</li>
-      <li><b>7 dias de suporte comigo por mensagem</b>Depois da call você não fica sozinha: tira dúvidas enquanto aplica.</li>
+      <li><b>4 encontros individuais, 1 por semana</b>Só eu e você, sem grupo — nada de se sentir perdida no meio de uma turma.</li>
+      <li><span class="semana">Semana 1</span><b>Diagnóstico e posicionamento</b>Eu olho seu perfil como uma marca olharia. Você sai com bio nova e diferencial definido, mesmo sem experiência.</li>
+      <li><span class="semana">Semana 2</span><b>Portfólio</b>A gente monta ou ajusta e escolhe o que mostrar. Sem trabalho pago ainda? Tudo bem, usamos o que você tem em casa.</li>
+      <li><span class="semana">Semana 3</span><b>Abordagem</b>Modelo de mensagem, lista de marcas e as primeiras mensagens enviadas — revisadas por mim antes de você apertar enviar.</li>
+      <li><span class="semana">Semana 4</span><b>Ajustes</b>Lemos as respostas (e os silêncios), corrigimos o que precisa e montamos seu plano dos próximos 30 dias.</li>
+      <li><b>Suporte por mensagem nas 4 semanas</b>Bateu dúvida na hora de aplicar? Você me chama.</li>
     </ul>
   </div>
 
-  <p class="rotulo">Como funciona</p>
-  <div class="card">
-    <ol class="passos">
-      <li><span><b>Você preenche seus dados e me chama no WhatsApp</b>: eu te explico como funciona e reservo a sua vaga para 2027.</span></li>
-      <li><span><b>Fazemos a call individual</b> — só eu e você, olhando o seu perfil juntas.</span></li>
-      <li><span><b>Você aplica com o meu suporte</b> por mensagem durante os 7 dias seguintes.</span></li>
-    </ol>
+  <p class="rotulo">Bônus só pra turma fundadora</p>
+  <div class="card destaque">
+    <ul class="itens bonus">
+      <li><b>Capas e Temas que Fazem Parar o Dedo, com IA</b>Use IA pra criar capas e assuntos que chamam atenção no feed — adeus ao medo de “meu perfil é fraco demais pra uma marca”.</li>
+      <li><b>Biblioteca de scripts “copie e cole”</b>Mensagens prontas pra adaptar e enviar, pra nunca mais travar na hora de abordar uma marca.</li>
+    </ul>
   </div>
 
-  <p class="rotulo">Dúvidas comuns</p>
   <div class="card">
-    <details>
-      <summary>Tenho poucos seguidores. Serve pra mim?</summary>
-      <p>Serve. Eu comecei com menos de 3 mil. No UGC a marca está olhando o seu conteúdo e o seu portfólio — e é exatamente isso que a gente ajusta.</p>
-    </details>
-    <details>
-      <summary>Qual a diferença pro curso Destrave o UGC?</summary>
-      <p>O curso é o passo a passo pra todo mundo. Na mentoria eu olho o <b>seu</b> perfil, a <b>sua</b> bio e o <b>seu</b> portfólio, e o plano é feito pra você.</p>
-    </details>
-    <details>
-      <summary>Por que são poucas vagas?</summary>
-      <p>Porque cada perfil é analisado por mim, individualmente. Não dá pra fazer isso com muita gente ao mesmo tempo sem perder qualidade.</p>
-    </details>
-    <details>
-      <summary>Como eu garanto a minha vaga?</summary>
-      <p>Preencha seus dados aqui embaixo e me chame no WhatsApp. Eu te explico como vai funcionar, você escolhe a sua data em 2027 e eu te passo o pagamento.</p>
-    </details>
+    <h2>Por que turma fundadora?</h2>
+    <p>É a <b>primeira turma</b> da mentoria de 4 semanas. Você entra antes de todo mundo, com atenção total minha e preço de fundadora. <b>Quando as 72 horas acabarem, o valor sobe</b> e esse preço não volta.</p>
   </div>
 
-  <div class="card destaque final reserva" id="reservar">
+  <div class="card garantia">
+    <div class="selo">7<small>dias</small></div>
+    <div>
+      <h2>Garantia de 7 dias</h2>
+      <p>Faça o primeiro encontro e aplique o que a gente combinar. Se nos primeiros 7 dias sentir que não é pra você, me avisa e eu devolvo todo o seu dinheiro. <b>O risco fica comigo.</b></p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Pra quem é</h2>
+    <p>Pra quem <b>já tem perfil, já tentou abordar marcas e continua sem fechar</b>. Se você está começando do zero, o curso Começando do Zero é o seu primeiro passo — depois você entra na mentoria.</p>
+    <p>As vagas são poucas, porque cada perfil é analisado individualmente.</p>
+  </div>
+
+  <div class="card destaque reserva" id="reservar">
     <span class="selo-2027"><span class="ponto"></span>Vagas para 2027 abertas</span>
-    <h2>Reserve a sua vaga para 2027</h2>
-    <p>Mentoria individual · <b>R$ 397</b> · poucas vagas por mês.</p>
-    <p>Deixe seus dados e me chame no WhatsApp: eu te explico como vai funcionar e já reservo a sua vaga.</p>
+    <h2>É simples: garanta sua vaga</h2>
+    <p>Preencha seus dados e me chame no WhatsApp. Eu te mando as <b>datas disponíveis</b> e reservo a sua vaga na turma fundadora.</p>
+    <div class="preco">
+      <small>Turma fundadora 2027</small>
+      <strong>R$ 1.497</strong>
+      <span>Só nas primeiras 72 horas</span>
+    </div>
 
     <form id="form-reserva">
       <label for="nome">Seu nome</label>
@@ -195,20 +193,20 @@
       <input id="email" type="email" placeholder="voce@email.com" required autocomplete="email">
       <label for="insta">Seu Instagram</label>
       <input id="insta" type="text" placeholder="@seuperfil" required>
-      <button class="btn" type="submit">Reservar minha vaga no WhatsApp <span class="seta">»</span></button>
+      <button class="btn" type="submit">Eu quero! Receber as datas <span class="seta">»</span></button>
     </form>
-    <p class="mini">Ao tocar no botão, o WhatsApp abre com seus dados prontos pra me enviar 🤍</p>
+    <p class="mini">O WhatsApp abre com seus dados prontos pra me enviar 🤍</p>
   </div>
 </main>
 
 <footer><a href="index.html">← Voltar aos links</a> · Iara Gonçalves ✿</footer>
 
 <script>
-  // reserva 2027: envia os dados para o WhatsApp da Iara (sem serviço externo)
+  // reserva: envia os dados para o WhatsApp da Iara (sem serviço externo)
   document.getElementById('form-reserva').addEventListener('submit', e => {
     e.preventDefault();
     const v = id => document.getElementById(id).value.trim();
-    const msg = `Oi, Iara! Quero reservar minha vaga na mentoria de UGC para 2027 e saber como vai funcionar.\nNome: ${v('nome')}\nE-mail: ${v('email')}\nInstagram: ${v('insta')}`;
+    const msg = `Oi, Iara! Quero garantir minha vaga na turma fundadora 2027 da mentoria "Seu Primeiro SIM em 30 Dias" e receber as datas disponíveis.\nNome: ${v('nome')}\nE-mail: ${v('email')}\nInstagram: ${v('insta')}`;
     window.open('https://wa.me/5561993734419?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
 </script>
