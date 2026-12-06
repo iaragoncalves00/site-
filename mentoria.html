@@ -80,6 +80,24 @@
   details[open] summary::after{content:"–"}
   details p{margin-top:8px;font-size:14.5px}
 
+  .selo-2027{
+    display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;
+    background:var(--forest);color:var(--butter);padding:8px 16px;border-radius:999px;
+    font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;
+  }
+  .selo-2027 .ponto{width:8px;height:8px;border-radius:50%;background:#7BD88F;box-shadow:0 0 0 0 rgba(123,216,143,.7);animation:pulsa 1.8s infinite}
+  @keyframes pulsa{70%{box-shadow:0 0 0 8px rgba(123,216,143,0)}100%{box-shadow:0 0 0 0 rgba(123,216,143,0)}}
+
+  .reserva{scroll-margin-top:16px}
+  .reserva form{display:grid;gap:8px;margin-top:16px;text-align:left}
+  .reserva label{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--forest);margin-top:6px}
+  .reserva input{
+    width:100%;padding:13px 16px;border-radius:12px;border:2px solid rgba(27,42,33,.18);
+    background:var(--cream);font:inherit;font-size:15px;color:var(--ink);
+  }
+  .reserva input:focus{outline:none;border-color:var(--olive)}
+  .reserva button.btn{border:0;cursor:pointer;width:100%;font-family:inherit;margin-top:12px}
+
   .final{text-align:center}
   .final .btn{margin-top:18px}
   footer{text-align:center;color:#c9c6b8;font-size:13px;padding:10px 20px 40px}
@@ -94,14 +112,15 @@
     <img src="iara.png" alt="Foto de Iara Gonçalves">
     <span class="base"></span>
   </div>
+  <span class="selo-2027"><span class="ponto"></span>Vagas para 2027 abertas</span>
   <p class="tag">Mentoria individual de UGC</p>
   <h1>Faça as marcas pararem de passar batido por você</h1>
   <p class="sub">Uma call só sua comigo: eu olho o seu perfil como uma marca olharia, mostro o que está te travando e você sai sabendo exatamente o que fazer.</p>
   <div class="preco"><small>Investimento</small><strong>R$ 397</strong></div>
-  <a class="btn" target="_blank" rel="noopener" href="https://wa.me/5561993734419?text=Oi%2C%20Iara!%20Vi%20a%20p%C3%A1gina%20da%20mentoria%20e%20quero%20saber%20as%20datas%20dispon%C3%ADveis.">
-    Eu quero! Ver as datas <span class="seta">»</span>
+  <a class="btn" href="#reservar">
+    Eu quero! Reservar minha vaga <span class="seta">»</span>
   </a>
-  <p class="mini">Você fala direto comigo no WhatsApp ✿ Poucas vagas por mês</p>
+  <p class="mini">Vagas de 2027 abertas ✿ Poucas vagas por mês</p>
 </header>
 
 <main>
@@ -137,7 +156,7 @@
   <p class="rotulo">Como funciona</p>
   <div class="card">
     <ol class="passos">
-      <li><span><b>Você me chama no WhatsApp</b> e eu te passo as datas disponíveis do mês.</span></li>
+      <li><span><b>Você preenche seus dados e me chama no WhatsApp</b>: eu te explico como funciona e reservo a sua vaga para 2027.</span></li>
       <li><span><b>Fazemos a call individual</b> — só eu e você, olhando o seu perfil juntas.</span></li>
       <li><span><b>Você aplica com o meu suporte</b> por mensagem durante os 7 dias seguintes.</span></li>
     </ol>
@@ -159,20 +178,39 @@
     </details>
     <details>
       <summary>Como eu garanto a minha vaga?</summary>
-      <p>É só me chamar no WhatsApp. Eu te mando as datas livres, você escolhe a sua e eu te explico o pagamento.</p>
+      <p>Preencha seus dados aqui embaixo e me chame no WhatsApp. Eu te explico como vai funcionar, você escolhe a sua data em 2027 e eu te passo o pagamento.</p>
     </details>
   </div>
 
-  <div class="card destaque final">
-    <h2>Sua próxima mensagem pra marca pode ter resposta.</h2>
+  <div class="card destaque final reserva" id="reservar">
+    <span class="selo-2027"><span class="ponto"></span>Vagas para 2027 abertas</span>
+    <h2>Reserve a sua vaga para 2027</h2>
     <p>Mentoria individual · <b>R$ 397</b> · poucas vagas por mês.</p>
-    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/5561993734419?text=Oi%2C%20Iara!%20Vi%20a%20p%C3%A1gina%20da%20mentoria%20e%20quero%20saber%20as%20datas%20dispon%C3%ADveis.">
-      Quero ver as datas <span class="seta">»</span>
-    </a>
-    <p class="mini">É só me chamar no WhatsApp e escolher a sua data 🤍</p>
+    <p>Deixe seus dados e me chame no WhatsApp: eu te explico como vai funcionar e já reservo a sua vaga.</p>
+
+    <form id="form-reserva">
+      <label for="nome">Seu nome</label>
+      <input id="nome" type="text" placeholder="Como posso te chamar?" required autocomplete="name">
+      <label for="email">Seu e-mail</label>
+      <input id="email" type="email" placeholder="voce@email.com" required autocomplete="email">
+      <label for="insta">Seu Instagram</label>
+      <input id="insta" type="text" placeholder="@seuperfil" required>
+      <button class="btn" type="submit">Reservar minha vaga no WhatsApp <span class="seta">»</span></button>
+    </form>
+    <p class="mini">Ao tocar no botão, o WhatsApp abre com seus dados prontos pra me enviar 🤍</p>
   </div>
 </main>
 
 <footer><a href="index.html">← Voltar aos links</a> · Iara Gonçalves ✿</footer>
+
+<script>
+  // reserva 2027: envia os dados para o WhatsApp da Iara (sem serviço externo)
+  document.getElementById('form-reserva').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const msg = `Oi, Iara! Quero reservar minha vaga na mentoria de UGC para 2027 e saber como vai funcionar.\nNome: ${v('nome')}\nE-mail: ${v('email')}\nInstagram: ${v('insta')}`;
+    window.open('https://wa.me/5561993734419?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  });
+</script>
 </body>
 </html>
