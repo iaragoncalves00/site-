@@ -307,7 +307,7 @@
   <section class="mentoria" id="mentoria">
     <p class="rotulo">Mentoria</p>
     <div class="card">
-      <span class="tipo">Acompanhamento individual</span>
+      <span class="tipo">✿ Vagas para 2027 abertas</span>
       <h2>Mentoria UGC comigo</h2>
       <p>Uma call individual em que eu olho o seu perfil como uma marca olharia e te mostro o que fazer.</p>
       <ul>
@@ -322,12 +322,14 @@
         <input id="nome" name="nome" type="text" placeholder="Como posso te chamar?" required autocomplete="name">
         <label for="email">Seu e-mail</label>
         <input id="email" name="email" type="email" placeholder="voce@email.com" required autocomplete="email">
-        <button class="btn" type="submit">Quero saber mais <span class="seta">→</span></button>
+        <label for="insta">Seu Instagram</label>
+        <input id="insta" name="insta" type="text" placeholder="@seuperfil" required>
+        <button class="btn" type="submit">Reservar minha vaga 2027 <span class="seta">→</span></button>
       </form>
 
       <p class="ou">ou</p>
       <a class="btn zap" target="_blank" rel="noopener"
-         href="https://wa.me/5561993734419?text=Oi%2C%20Iara!%20Vi%20seu%20biosite%20e%20quero%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20mentoria%20de%20UGC.">
+         href="https://wa.me/5561993734419?text=Oi%2C%20Iara!%20Vi%20seu%20biosite%20e%20quero%20reservar%20minha%20vaga%20na%20mentoria%20de%20UGC%20para%202027.">
         Falar no WhatsApp <span class="seta">→</span>
       </a>
       <p class="nota">Respondo pessoalmente ✿</p>
@@ -355,7 +357,8 @@
     e.preventDefault();
     const nome = document.getElementById('nome').value.trim();
     const email = document.getElementById('email').value.trim();
-    const msg = `Oi, Iara! Quero mais informações sobre a mentoria de UGC.\nMeu nome: ${nome}\nMeu e-mail: ${email}`;
+    const insta = document.getElementById('insta').value.trim();
+    const msg = `Oi, Iara! Quero reservar minha vaga na mentoria de UGC para 2027 e saber como vai funcionar.\nNome: ${nome}\nE-mail: ${email}\nInstagram: ${insta}`;
     window.open('https://wa.me/5561993734419?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
 </script>
