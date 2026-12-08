@@ -120,12 +120,12 @@
   <p class="sub">Mentoria individual pra você sair do silêncio das marcas e fechar sua primeira parceria em 30 dias.</p>
 
   <div class="preco">
-    <small>Turma fundadora 2027</small>
+    <small>Mentoria individual · 2027</small>
     <strong>R$ 1.497</strong>
-    <span>Preço de fundadora válido só nas primeiras 72 horas</span>
+    <span>4 encontros individuais + suporte nas 4 semanas</span>
   </div>
   <a class="btn" href="#reservar">Eu quero! <span class="seta">»</span></a>
-  <p class="mini">4 encontros individuais ✿ Garantia de 7 dias</p>
+  <p class="mini">Poucas vagas por mês ✿ Atendimento individual</p>
 </header>
 
 <main>
@@ -149,7 +149,7 @@
     </ul>
   </div>
 
-  <p class="rotulo">Bônus só pra turma fundadora</p>
+  <p class="rotulo">Bônus</p>
   <div class="card destaque">
     <ul class="itens bonus">
       <li><b>Capas e Temas que Fazem Parar o Dedo, com IA</b>Use IA pra criar capas e assuntos que chamam atenção no feed — adeus ao medo de “meu perfil é fraco demais pra uma marca”.</li>
@@ -157,18 +157,6 @@
     </ul>
   </div>
 
-  <div class="card">
-    <h2>Por que turma fundadora?</h2>
-    <p>É a <b>primeira turma</b> da mentoria de 4 semanas. Você entra antes de todo mundo, com atenção total minha e preço de fundadora. <b>Quando as 72 horas acabarem, o valor sobe</b> e esse preço não volta.</p>
-  </div>
-
-  <div class="card garantia">
-    <div class="selo">7<small>dias</small></div>
-    <div>
-      <h2>Garantia de 7 dias</h2>
-      <p>Faça o primeiro encontro e aplique o que a gente combinar. Se nos primeiros 7 dias sentir que não é pra você, me avisa e eu devolvo todo o seu dinheiro. <b>O risco fica comigo.</b></p>
-    </div>
-  </div>
 
   <div class="card">
     <h2>Pra quem é</h2>
@@ -179,11 +167,11 @@
   <div class="card destaque reserva" id="reservar">
     <span class="selo-2027"><span class="ponto"></span>Vagas para 2027 abertas</span>
     <h2>É simples: garanta sua vaga</h2>
-    <p>Preencha seus dados e me chame no WhatsApp. Eu te mando as <b>datas disponíveis</b> e reservo a sua vaga na turma fundadora.</p>
+    <p>Preencha seus dados e me chame no WhatsApp. Eu te mando as <b>datas disponíveis</b> e reservo a sua vaga.</p>
     <div class="preco">
-      <small>Turma fundadora 2027</small>
+      <small>Mentoria individual · 2027</small>
       <strong>R$ 1.497</strong>
-      <span>Só nas primeiras 72 horas</span>
+      <span>4 encontros individuais + suporte nas 4 semanas</span>
     </div>
 
     <form id="form-reserva">
@@ -206,7 +194,7 @@
   document.getElementById('form-reserva').addEventListener('submit', e => {
     e.preventDefault();
     const v = id => document.getElementById(id).value.trim();
-    const msg = `Oi, Iara! Quero garantir minha vaga na turma fundadora 2027 da mentoria "Seu Primeiro SIM em 30 Dias" e receber as datas disponíveis.\nNome: ${v('nome')}\nE-mail: ${v('email')}\nInstagram: ${v('insta')}`;
+    const msg = `Oi, Iara! Quero reservar minha vaga para 2027 na mentoria "Seu Primeiro SIM em 30 Dias" e receber as datas disponíveis.\nNome: ${v('nome')}\nE-mail: ${v('email')}\nInstagram: ${v('insta')}`;
     window.open('https://wa.me/5561993734419?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
 </script>
